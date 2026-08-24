@@ -1,0 +1,6 @@
+{
+  "name": "BazaarFresh - Indian Kitchen Grocery Store",
+  "description": "A fresh grocery shopping supermarket app with simple product names like Milk and Butter, visual AI picture product matching, live GPS current location detection, INR (₹) pricing, fast cart checkout with multiple payment options, and dataset manager.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
